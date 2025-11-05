@@ -1,0 +1,34 @@
+{
+    "folders": [
+        {
+            "name": "AI Native Flutter App",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "dart.flutterSdkPath": null,
+        "dart.projectSearchDepth": 5,
+        "dart.analysisServerFolding": true,
+        "dart.enableSdkFormatter": true,
+        "dart.runPubGetOnPubspecChanges": "prompt",
+        "dart.warnWhenEditingFilesOutsideWorkspace": false,
+        "dart.allowAnalytics": false,
+        "dart.previewFlutterUiGuides": true,
+        "dart.flutterOutline": true,
+        "editor.formatOnSave": true,
+        "editor.rulers": [
+            80
+        ],
+        "files.exclude": {
+            "**/.dart_tool": true,
+            "**/.packages": true,
+            "**/build": true
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "dart-code.dart-code",
+            "dart-code.flutter"
+        ]
+    }
+}
